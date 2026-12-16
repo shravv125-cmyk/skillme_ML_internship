@@ -1,5 +1,5 @@
 # Handwritten Digit Recognition & Model Comparison
-### SkillMe Machine Learning Internship — Week 1 & Week 2
+### SkillMe Machine Learning Internship 
 
 ## 📌 Project Overview
 
